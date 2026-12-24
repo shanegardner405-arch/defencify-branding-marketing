@@ -10,7 +10,7 @@
 
 ## Purpose
 
-This file is the **extraction manifest** for Dexter (any future Claude Code session). When generating any Defencify digital asset (email, slide, banner, landing page, social post, course UI), do NOT re-derive brand elements. Pull directly from the paths below.
+This file is the **extraction manifest** for anyone, or any AI tool, producing Defencify assets. When generating any Defencify digital asset (email, slide, banner, landing page, social post, course UI), do NOT re-derive brand elements. Pull directly from the paths below.
 
 If a needed component is missing from this list, extract it once from the canonical PDF (`~/Downloads/Brandbook_Defencify 2026.pdf`) using the `extract.py` recipe in this directory and add it to the index before using.
 
@@ -264,7 +264,7 @@ Hashes match → in sync. Drift → re-run `./sync.sh`.
 
 ---
 
-## 11. Dexter usage protocol
+## 11. Usage protocol
 
 Whenever a Defencify deliverable is being generated (email, doc, slide, landing page, social asset, course UI mock):
 
